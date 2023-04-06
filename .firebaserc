@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "buffburgerhouse-3102a"
+  },
+  "targets": {
+    "buffburgerhouse-3102a": {
+      "hosting": {
+        "buff": [
+          "buffburgerhouse-3102a"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

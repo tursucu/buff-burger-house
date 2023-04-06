@@ -1,0 +1,18 @@
+{
+  "functions": {
+    "source": ".output/server"
+  },
+  "hosting": [
+    {
+      "site": "buffburgerhouse-3102a",
+      "public": ".output/public",
+      "cleanUrls": true,
+      "rewrites": [
+        {
+          "source": "**",
+          "function": "newserver"
+        }
+      ]
+    }
+  ]
+}
